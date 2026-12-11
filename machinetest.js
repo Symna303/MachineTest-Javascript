@@ -22,7 +22,7 @@ function displayProducts(items){
                 <div class= "card shadow h-100">
                     <img src="${product.image}" class="card-img-top p-3"
                     style="height:200px; object-fit:contain;">
-                    <div class="card-body">
+                    <div class="card-body d-flex flex-column">
                     <h5 class="card-title">
                          ${product.title}
                     </h5>
